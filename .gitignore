@@ -1,0 +1,19 @@
+# Environment variables - NEVER commit real keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs (optional - you may want to keep these as evidence, your call)
+# logs/*.json
+
+# OS noise
+.DS_Store
+Thumbs.db
